@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SmokeSuite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="daily_bake.generic.listnerutility.ListImpClass"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="smokeTest.UsersTest">
+        <methods>
+          <include name="verifyaddNewUsersTest"/>
+          <include name="configBS"/>
+          <include name="configBC"/>
+          <include name="configureAS"/>
+          <include name="configureAC"/>
+          <include name="configAM"/>
+          <include name="verifyUsernameTxtFldUsersTest"/>
+          <include name="configBM"/>
+        </methods>
+      </class> <!-- smokeTest.UsersTest -->
+      <class name="smokeTest.ProductsTest">
+        <methods>
+          <include name="verifyViewdetailsBtnTest"/>
+          <include name="verifyDeleteBtnTest"/>
+          <include name="configBS"/>
+          <include name="configBC"/>
+          <include name="configureAS"/>
+          <include name="configureAC"/>
+          <include name="configAM"/>
+          <include name="configBM"/>
+        </methods>
+      </class> <!-- smokeTest.ProductsTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [SmokeSuite] -->

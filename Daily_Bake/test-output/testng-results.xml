@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-14T09:08:26Z" name="Default suite" finished-at="2026-02-14T09:08:33Z" duration-ms="6541">
+    <groups>
+    </groups>
+    <test started-at="2026-02-14T09:08:26Z" name="Default test" finished-at="2026-02-14T09:08:33Z" duration-ms="6541">
+      <class name="integrationTest.StocksIntegrationTest">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:integrationTest.StocksIntegrationTest@55cb6996]" started-at="2026-02-14T09:08:26Z" name="configBS" finished-at="2026-02-14T09:08:26Z" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:integrationTest.StocksIntegrationTest@55cb6996]" started-at="2026-02-14T09:08:26Z" name="configBC" finished-at="2026-02-14T09:08:27Z" duration-ms="1278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:integrationTest.StocksIntegrationTest@55cb6996]" started-at="2026-02-14T09:08:27Z" name="configBM" finished-at="2026-02-14T09:08:28Z" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="verifyStockAddedinStockUpdatedinPOSAvailableQTY()[pri:0, instance:integrationTest.StocksIntegrationTest@55cb6996]" started-at="2026-02-14T09:08:28Z" name="verifyStockAddedinStockUpdatedinPOSAvailableQTY" finished-at="2026-02-14T09:08:32Z" duration-ms="4276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStockAddedinStockUpdatedinPOSAvailableQTY -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:integrationTest.StocksIntegrationTest@55cb6996]" started-at="2026-02-14T09:08:32Z" name="configAM" finished-at="2026-02-14T09:08:32Z" duration-ms="261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configureAC()[pri:0, instance:integrationTest.StocksIntegrationTest@55cb6996]" started-at="2026-02-14T09:08:32Z" name="configureAC" finished-at="2026-02-14T09:08:33Z" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAC -->
+        <test-method is-config="true" signature="configureAS()[pri:0, instance:integrationTest.StocksIntegrationTest@55cb6996]" started-at="2026-02-14T09:08:33Z" name="configureAS" finished-at="2026-02-14T09:08:33Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAS -->
+      </class> <!-- integrationTest.StocksIntegrationTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

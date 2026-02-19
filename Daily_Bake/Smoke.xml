@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SmokeSuite">
+<listeners>
+		<listener class-name="daily_bake.generic.listnerutility.ListImpClass" />
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="smokeTest.StocksTest"/>
+      <class name="smokeTest.ProductsTest"/>
+      <class name="smokeTest.SalesTest"/>
+      <class name="smokeTest.UsersTest"/>
+      <class name="smokeTest.POSTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- SmokeSuite -->
